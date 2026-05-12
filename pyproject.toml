@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "fabric-delta-generator"
+version = "0.1.0"
+description = "A Python package for generating synthetic incremental delta data for SQL Server and Microsoft Fabric-style testing pipelines."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+authors = [
+    { name = "Olayemi Okewole" }
+]
+
+keywords = [
+    "synthetic-data",
+    "data-generation",
+    "sql-server",
+    "microsoft-fabric",
+    "testing",
+    "delta-data"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Topic :: Database",
+    "Topic :: Software Development :: Testing"
+]
+
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "faker>=24.0",
+    "pyodbc>=5.0",
+    "SQLAlchemy>=2.0"
+]
+
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5.0",
+    "black>=24.0"
+]
+
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"

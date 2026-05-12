@@ -1,0 +1,13 @@
+pip install -e .            # install the package in editable mode
+pip install -e ".[dev]"     # installs package in editable development mode
+
+
+python -m fabric_delta_generator.runners.run_patient_delta --server NNVMBIDB01T --database ModernDataPlatform
+python -m fabric_delta_generator.runners.run_clinician_delta --server NNVMBIDB01T --database ModernDataPlatform
+python -m fabric_delta_generator.runners.run_service_investigations_delta --server NNVMBIDB01T --database ModernDataPlatform
+python -m fabric_delta_generator.runners.run_service_samples_delta --server NNVMBIDB01T --database ModernDataPlatform
+python -m fabric_delta_generator.runners.run_service_user_delta --server NNVMBIDB01T --database ModernDataPlatform
+python -m fabric_delta_generator.runners.run_location_delta --server NNVMBIDB01T --database ModernDataPlatform
+python -m fabric_delta_generator.runners.run_service_request_delta --server NNVMBIDB01T --database ModernDataPlatform
+python -m fabric_delta_generator.runners.run_service_report_delta --server NNVMBIDB01T --database ModernDataPlatform
+python -m fabric_delta_generator.runners.run_service_result_delta --server NNVMBIDB01T --database ModernDataPlatform
