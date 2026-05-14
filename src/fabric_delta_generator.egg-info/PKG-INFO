@@ -1,3 +1,30 @@
 Metadata-Version: 2.4
-Name: fabric_delta_generator
-Version: 0.0.0
+Name: fabric-delta-generator
+Version: 0.1.0
+Summary: A Python package for generating synthetic incremental delta data for SQL Server and Microsoft Fabric-style testing pipelines.
+Author: Olayemi Okewole
+License: MIT
+Keywords: synthetic-data,data-generation,sql-server,microsoft-fabric,testing,delta-data
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: Intended Audience :: Information Technology
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Operating System :: OS Independent
+Classifier: Topic :: Database
+Classifier: Topic :: Software Development :: Testing
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=2.0
+Requires-Dist: numpy>=1.24
+Requires-Dist: faker>=24.0
+Requires-Dist: pyodbc>=5.0
+Requires-Dist: SQLAlchemy>=2.0
+Requires-Dist: tomli>=2.0; python_version < "3.11"
+Requires-Dist: python-dotenv>=1.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: ruff>=0.5.0; extra == "dev"
+Requires-Dist: black>=24.0; extra == "dev"

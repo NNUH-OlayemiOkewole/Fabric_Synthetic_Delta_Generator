@@ -1,0 +1,23 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration files
+config/*.toml
+!config/config.example.toml
+
+# Local generated data / exports
+data/
+exports/
+output/
+*.log
+
+# Python cache/build artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/

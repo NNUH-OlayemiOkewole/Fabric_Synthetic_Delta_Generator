@@ -4,6 +4,7 @@ src/fabric_delta_generator/__init__.py
 src/fabric_delta_generator.egg-info/PKG-INFO
 src/fabric_delta_generator.egg-info/SOURCES.txt
 src/fabric_delta_generator.egg-info/dependency_links.txt
+src/fabric_delta_generator.egg-info/requires.txt
 src/fabric_delta_generator.egg-info/top_level.txt
 src/fabric_delta_generator/core/__init__.py
 src/fabric_delta_generator/core/timediff.py
@@ -20,5 +21,15 @@ src/fabric_delta_generator/generators/service_result_delta.py
 src/fabric_delta_generator/generators/service_samples_delta.py
 src/fabric_delta_generator/generators/service_user_delta.py
 src/fabric_delta_generator/runners/__init__.py
+src/fabric_delta_generator/runners/common.py
 src/fabric_delta_generator/runners/legacy_main.py
+src/fabric_delta_generator/runners/run_clinician_delta.py
+src/fabric_delta_generator/runners/run_location_delta.py
+src/fabric_delta_generator/runners/run_patient_delta.py
+src/fabric_delta_generator/runners/run_service_investigations_delta.py
+src/fabric_delta_generator/runners/run_service_report_delta.py
+src/fabric_delta_generator/runners/run_service_request_delta.py
+src/fabric_delta_generator/runners/run_service_result_delta.py
+src/fabric_delta_generator/runners/run_service_samples_delta.py
+src/fabric_delta_generator/runners/run_service_user_delta.py
 src/fabric_delta_generator/sql/__init__.py

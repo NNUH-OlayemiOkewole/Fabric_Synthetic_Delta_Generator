@@ -11,3 +11,19 @@ python -m fabric_delta_generator.runners.run_location_delta --server NNVMBIDB01T
 python -m fabric_delta_generator.runners.run_service_request_delta --server NNVMBIDB01T --database ModernDataPlatform
 python -m fabric_delta_generator.runners.run_service_report_delta --server NNVMBIDB01T --database ModernDataPlatform
 python -m fabric_delta_generator.runners.run_service_result_delta --server NNVMBIDB01T --database ModernDataPlatform
+python -B -c "from fabric_delta_generator.config import load_config; c = load_config('config/local.toml'); print(c.connection.database)"
+
+python -m fabric_delta_generator.runners.run_patient_delta --config config/local.toml
+
+python -m fabric_delta_generator.runners.run_clinician_delta --config config/local.toml
+python -m fabric_delta_generator.runners.run_service_investigations_delta --config config/local.toml
+
+Run All Deltas
+python -m fabric_delta_generator.runners.run_all_deltas --config config/local.toml
+
+Run dependency heavy compoents using:
+python -m fabric_delta_generator.runners.run_all_deltas --config config/local.toml --only service_request,service_report,service_result
+
+Run skipping selected deltas
+python -m fabric_delta_generator.runners.run_all_deltas --config config/local.toml --skip service_request,service_report,service_result
+

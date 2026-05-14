@@ -8,9 +8,9 @@ from fabric_delta_generator.core.timediff import Timediff
 from fabric_delta_generator.db.sql_connector import DatabaseConnector
 
 class serviceInvestigationsInserts:
-    def __init__(self, db_connecor, existing_df):
+     def __init__(self, db_connector, existing_df):
         self.fake = Faker('en_GB')
-        self.db_connector = db_connecor
+        self.db_connector = db_connector
         self.existing_df = existing_df
     
     def generate_acronym(self, name):
